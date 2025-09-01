@@ -1,0 +1,1 @@
+trim_galore --fastqc --gzip --paired --quality 30 --length 35 --output_dir trim_galore_paired SRR23638653_1.fastq.gz SRR23638653_2.fastq.gz
